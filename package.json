@@ -1,0 +1,31 @@
+{
+  "name": "contactbook-backend",
+  "version": "1.0.0",
+  "description": "\"# DC24V7X623_ChauTanNguyen\"",
+  "homepage": "https://github.com/NguyenIC7979/DC24V7X623_ChauTanNguyen_BACKEND_1#readme",
+  "bugs": {
+    "url": "https://github.com/NguyenIC7979/DC24V7X623_ChauTanNguyen_BACKEND_1/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NguyenIC7979/DC24V7X623_ChauTanNguyen_BACKEND_1.git"
+  },
+  "license": "ISC",
+  "author": "Tan Nguyen",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.4.0",
+    "eslint": "^9.39.1",
+    "eslint-config-prettier": "^9.1.0",
+    "nodemon": "^3.1.0",
+    "prettier": "^3.3.3"
+  }
+}
